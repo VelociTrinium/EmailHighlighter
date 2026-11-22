@@ -165,7 +165,7 @@ const classificationRules = [
         id: "microsoft",
         backgroundColors: ["#F25022cc", "#7FBA00cc", "#00A4EFcc", "#FFB900cc"],
         textColor: "#000000",
-        senders: ["@microsoft.com", "@email.careers.microsoft.com", "@accountprotection.microsoft.com"],
+        senders: ["microsoft.com", "microsoftrewards.com"],
         subjects: [],
         contents: []
     },
