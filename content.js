@@ -185,6 +185,14 @@ const classificationRules = [
         subjects: [],
         contents: []
     },
+        {
+        id: "x.ai",
+        backgroundColors: ["#ecedefcc", "#e1e3f0cc", "#cfd4f2cc"],
+        textColor: "#000000ff",
+        senders: ["noreply@x.ai"],
+        subjects: [],
+        contents: []
+    },
     {
         id: "quilbot",
         backgroundColor: "#088B4Ccc",
