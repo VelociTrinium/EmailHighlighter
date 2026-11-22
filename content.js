@@ -124,7 +124,7 @@ const classificationRules = [
     {
         id: "openai",
         backgroundColor: "#cecececc",
-        textColor: "#ffffff",
+        textColor: "#212121ff",
         senders: ["@email.openai.com"],
         subjects: [],
         contents: []
