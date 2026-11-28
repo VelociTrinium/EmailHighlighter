@@ -90,6 +90,14 @@ const classificationRules = [
         contents: []
     },
     {
+        id: "huggingface",
+        backgroundColors: ["#f7cb1dcc", "#f7980bcc"],
+        textColor: "#000000ff",
+        senders: ["@huggingface.co"],
+        subjects: [],
+        contents: []
+    },      
+    {
         id: "patreon",
         backgroundColor: "#FF424Dcc",
         textColor: "#ffffff",
