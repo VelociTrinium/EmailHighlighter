@@ -234,6 +234,14 @@ const classificationRules = [
         contents: []
     },
     {
+        id: "discord",
+        backgroundColors: ["#5462e5cc", "#424bc8cc"],
+        textColor: "#ffffffff",
+        senders: ["@discord.com"],
+        subjects: [],
+        contents: []
+    },
+    {
         id: "pinterest",
         backgroundColor: "#df0022cc",
         textColor: "#ffffff",
